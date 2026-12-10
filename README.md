@@ -179,19 +179,27 @@ A private digital space for long-distance couples and best friends, featuring sh
 
 <!-- GITHUB ANALYTICS -->
 
+
+<!-- GITHUB ANALYTICS -->
+
 ## GITHUB ANALYTICS
 
 <div align="center">
 
-<a href="https://github-readme-stats.vercel.app/api?username=Harapriya07">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Harapriya07&show_icons=true&hide_border=true&theme=transparent&title_color=59D9B5&icon_color=9B8CFF&text_color=E5E5EF&bg_color=0B0B12" alt="GitHub statistics"/>
+<a href="https://github.com/Harapriya07">
+<img height="170"
+src="https://github-stats-extended.vercel.app/api?username=Harapriya07&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent&title_color=59D9B5&icon_color=9B8CFF&text_color=E5E5EF&bg_color=0B0B12"
+alt="GitHub Statistics"/>
 </a>
 
-<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=Harapriya07">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harapriya07&layout=compact&hide_border=true&theme=transparent&title_color=59D9B5&text_color=E5E5EF&bg_color=0B0B12" alt="Most used programming languages"/>
+<a href="https://github.com/Harapriya07">
+<img height="170"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=Harapriya07&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=59D9B5&text_color=E5E5EF&bg_color=0B0B12"
+alt="Most Used Languages"/>
 </a>
 
 </div>
+
 
 <!-- CURRENT FOCUS -->
 
